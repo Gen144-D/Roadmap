@@ -1,33 +1,118 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# TradeMap - AI-Powered Trading Education Platform
 
-## Getting Started
+A comprehensive web application that provides visual learning roadmaps for aspiring traders in the Philippines. Master stocks (PSE), forex, and crypto trading through structured, AI-powered learning paths.
 
-First, run the development server:
+## 🚀 Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+### Core Features (MVP)
+- **Interactive Roadmap Viewer**: Visual node-based roadmaps for PSE, Forex, and Crypto trading
+- **User Authentication**: Google Sign-in and Email/Password authentication via Firebase
+- **AI-Powered Recommendations**: Personalized learning paths based on onboarding quiz
+- **Progress Tracking**: Track completed modules and maintain learning streaks
+- **Resource Library**: Curated learning resources (videos, articles, courses, tools)
+- **User Dashboard**: View progress, stats, and AI-recommended next steps
+- **Responsive Design**: Works seamlessly on desktop and mobile devices
+
+## 🛠 Tech Stack
+
+### Frontend
+- **Framework**: Next.js 14 with App Router
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS
+- **Roadmap Visualization**: ReactFlow
+- **Animations**: Framer Motion
+- **Icons**: Lucide React
+
+### Backend & Database
+- **Authentication**: Firebase Auth (Google, Email/Password)
+- **Database**: Firestore
+- **Storage**: Firebase Storage
+- **Hosting**: Firebase Hosting
+
+## 📋 Project Structure
+
+```
+src/
+├── app/              # Next.js app router pages
+├── components/       # React components
+├── context/         # Auth context
+├── lib/             # Utilities (Firebase, roadmap data)
+└── types/           # TypeScript types
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🚦 Getting Started
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Prerequisites
+- Node.js 18+ and npm
+- Firebase account
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Installation
 
-## Learn More
+```bash
+# Install dependencies
+npm install
 
-To learn more about Next.js, take a look at the following resources:
+# Set up environment variables
+cp .env.local.example .env.local
+# Edit .env.local with your Firebase credentials
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+# Run development server
+npm run dev
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Open [http://localhost:3000](http://localhost:3000) to see the app.
+
+## 📚 Current Implementation
+
+✅ **Phase 1 Complete:**
+- Landing page with hero, features, roadmaps preview
+- Navigation component with auth state
+- Authentication context setup
+- TypeScript types and interfaces
+- Firebase configuration (client-side)
+- Onboarding quiz component (multi-step form)
+- Sample roadmap and resource data structure
+
+🔄 **Phase 2 In Progress:**
+- Build interactive roadmap viewer with ReactFlow
+- Implement progress tracking system
+- Create resource library
+
+📋 **Planned:**
+- User dashboard
+- AI recommendation engine
+- Auth pages (Sign in/Sign up)
+- Admin panel for content management
+- Flutter mobile app
+
+## 🎯 Development Priority
+
+Follow the numbered tasks in Phase 2-4 to continue building:
+
+1. Create authentication pages (signin, signup)
+2. Build roadmap viewer component with ReactFlow
+3. Implement progress tracking in Firestore
+4. Create user dashboard
+5. Add resource library with search/filter
+6. Implement AI recommendations
+7. Add remaining roadmaps (Forex, Crypto)
+8. Polish UI/UX and mobile responsiveness
+
+## 🌐 Deployment
+
+```bash
+# Build for production
+npm run build
+
+# Deploy to Firebase Hosting
+npm install -g firebase-tools
+firebase init
+firebase deploy
+```
+
+---
+
+**Next Steps:** Continue with Phase 2 implementation. See TODO list for detailed tasks.
 
 ## Deploy on Vercel
 
