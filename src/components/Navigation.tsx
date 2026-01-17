@@ -24,7 +24,7 @@ export function Navigation() {
 
           {/* Desktop Menu */}
           <div className="hidden md:flex items-center gap-8">
-            <Link href="#roadmaps" className="text-gray-600 dark:text-gray-400 hover:text-blue-600 transition">
+            <Link href="/roadmaps" className="text-gray-600 dark:text-gray-400 hover:text-blue-600 transition font-medium">
               Roadmaps
             </Link>
             <Link href="/resources" className="text-gray-600 dark:text-gray-400 hover:text-blue-600 transition">
@@ -33,9 +33,10 @@ export function Navigation() {
             <Link href="#features" className="text-gray-600 dark:text-gray-400 hover:text-blue-600 transition">
               Features
             </Link>
-            <Link href="/community" className="text-gray-600 dark:text-gray-400 hover:text-blue-600 transition">
-              Community
-            </Link>
+            <div className="flex items-center gap-2 cursor-not-allowed opacity-60">
+              <span className="text-gray-600 dark:text-gray-400">Community</span>
+              <span className="text-xs px-2 py-1 bg-yellow-100 dark:bg-yellow-900 text-yellow-800 dark:text-yellow-300 rounded-full font-medium">Coming Soon</span>
+            </div>
 
             {/* Auth Buttons */}
             {!loading && (
@@ -92,15 +93,16 @@ export function Navigation() {
               className="md:hidden border-t border-gray-200 dark:border-slate-700"
             >
               <div className="px-4 py-4 flex flex-col gap-4">
-                <Link href="#roadmaps" className="text-gray-600 dark:text-gray-400 hover:text-blue-600 transition">
+                <Link href="/roadmaps" className="text-gray-600 dark:text-gray-400 hover:text-blue-600 transition font-medium">
                   Roadmaps
                 </Link>
                 <Link href="#features" className="text-gray-600 dark:text-gray-400 hover:text-blue-600 transition">
                   Features
                 </Link>
-                <Link href="/community" className="text-gray-600 dark:text-gray-400 hover:text-blue-600 transition">
-                  Community
-                </Link>
+                <div className="flex items-center gap-2 cursor-not-allowed opacity-60">
+                  <span className="text-gray-600 dark:text-gray-400">Community</span>
+                  <span className="text-xs px-2 py-1 bg-yellow-100 dark:bg-yellow-900 text-yellow-800 dark:text-yellow-300 rounded-full font-medium">Coming Soon</span>
+                </div>
 
                 {!loading && (
                   <>

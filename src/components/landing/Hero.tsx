@@ -26,20 +26,22 @@ export function Hero() {
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center mb-12">
-            <motion.button
+            <motion.a
+              href="/signup"
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
-              className="px-8 py-4 bg-blue-600 text-white font-semibold rounded-lg shadow-lg hover:bg-blue-700 transition"
+              className="px-8 py-4 bg-blue-600 text-white font-semibold rounded-lg shadow-lg hover:bg-blue-700 transition inline-block"
             >
               Start Your Journey
-            </motion.button>
-            <motion.button
+            </motion.a>
+            <motion.a
+              href="/roadmaps"
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
-              className="px-8 py-4 bg-white dark:bg-slate-800 text-blue-600 dark:text-blue-400 font-semibold rounded-lg shadow-lg border-2 border-blue-600 hover:bg-blue-50 dark:hover:bg-slate-700 transition"
+              className="px-8 py-4 bg-white dark:bg-slate-800 text-blue-600 dark:text-blue-400 font-semibold rounded-lg shadow-lg border-2 border-blue-600 hover:bg-blue-50 dark:hover:bg-slate-700 transition inline-block"
             >
               Explore Roadmaps
-            </motion.button>
+            </motion.a>
           </div>
 
           {/* Stats */}
@@ -121,65 +123,111 @@ export function Features() {
 }
 
 export function Roadmaps() {
-  const roadmaps = [
+  const categories = [
     {
-      title: 'PSE Trader Path',
-      description: 'Master the Philippine Stock Exchange',
-      difficulty: 'Beginner → Advanced',
-      modules: 15,
-      color: 'bg-green-50 border-green-200'
+      title: 'Trading Paths',
+      roadmaps: [
+        {
+          id: 'pse',
+          title: 'PSE Trading',
+          description: 'Master the Philippine Stock Exchange',
+          difficulty: 'Beginner → Advanced',
+          icon: '📈'
+        },
+        {
+          id: 'forex',
+          title: 'Forex Trading',
+          description: 'Currency trading from fundamentals to strategies',
+          difficulty: 'Beginner → Advanced',
+          icon: '💱'
+        },
+        {
+          id: 'crypto',
+          title: 'Crypto Trading',
+          description: 'Bitcoin, altcoins, and DeFi strategies',
+          difficulty: 'Beginner → Advanced',
+          icon: '₿'
+        }
+      ]
     },
     {
-      title: 'Forex Trading Path',
-      description: 'Currency trading fundamentals to advanced strategies',
-      difficulty: 'Beginner → Advanced',
-      modules: 15,
-      color: 'bg-blue-50 border-blue-200'
-    },
-    {
-      title: 'Crypto Trading Path',
-      description: 'Bitcoin, altcoins, and DeFi trading strategies',
-      difficulty: 'Beginner → Advanced',
-      modules: 15,
-      color: 'bg-orange-50 border-orange-200'
+      title: 'Skill-Based Learning',
+      roadmaps: [
+        {
+          id: 'fundamentals',
+          title: 'Trading Fundamentals',
+          description: 'Core concepts for all traders',
+          difficulty: 'Beginner',
+          icon: '📚'
+        },
+        {
+          id: 'technical',
+          title: 'Technical Analysis',
+          description: 'Chart patterns, indicators, and analysis',
+          difficulty: 'Intermediate',
+          icon: '📊'
+        },
+        {
+          id: 'risk',
+          title: 'Risk Management',
+          description: 'Position sizing and portfolio protection',
+          difficulty: 'Intermediate',
+          icon: '🛡️'
+        }
+      ]
     }
   ];
 
   return (
-    <section className="py-20 bg-gradient-to-br from-gray-50 to-gray-100 dark:from-slate-800 dark:to-slate-900">
+    <section className="py-20 bg-white dark:bg-slate-900">
       <div className="container mx-auto px-4">
-        <div className="text-center mb-12">
-          <h2 className="text-4xl font-bold text-gray-900 dark:text-white mb-4">Our Trading Roadmaps</h2>
-          <p className="text-gray-600 dark:text-gray-400 text-lg">Choose your path and start learning today</p>
+        <div className="text-center mb-16">
+          <h2 className="text-4xl font-bold text-gray-900 dark:text-white mb-4">Trading Roadmaps</h2>
+          <p className="text-gray-600 dark:text-gray-400 text-lg max-w-2xl mx-auto">Explore our collection of structured learning paths for traders at every level</p>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-8">
-          {roadmaps.map((roadmap, index) => (
-            <motion.div
-              key={index}
-              whileHover={{ y: -10 }}
-              className={`${roadmap.color} border-2 p-8 rounded-xl shadow hover:shadow-xl transition`}
-            >
-              <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-2">{roadmap.title}</h3>
-              <p className="text-gray-600 dark:text-gray-400 mb-4">{roadmap.description}</p>
-              <div className="space-y-2 mb-6">
-                <p className="text-sm text-gray-600 dark:text-gray-400">
-                  <span className="font-semibold">Difficulty:</span> {roadmap.difficulty}
-                </p>
-                <p className="text-sm text-gray-600 dark:text-gray-400">
-                  <span className="font-semibold">Modules:</span> {roadmap.modules}
-                </p>
-              </div>
-              <motion.button
-                whileHover={{ scale: 1.02 }}
-                whileTap={{ scale: 0.98 }}
-                className="w-full px-4 py-2 bg-blue-600 text-white font-semibold rounded-lg hover:bg-blue-700 transition"
-              >
-                View Roadmap
-              </motion.button>
-            </motion.div>
-          ))}
-        </div>
+        {categories.map((category, catIndex) => (
+          <div key={catIndex} className="mb-16">
+            <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-8">{category.title}</h3>
+            <div className="grid md:grid-cols-3 gap-6">
+              {category.roadmaps.map((roadmap, index) => (
+                <motion.a
+                  key={index}
+                  href={`/roadmap/${roadmap.id}`}
+                  whileHover={{ y: -4 }}
+                  className="group block p-6 bg-gradient-to-br from-gray-50 to-gray-100 dark:from-slate-800 dark:to-slate-700 rounded-lg border border-gray-200 dark:border-slate-600 hover:border-blue-400 dark:hover:border-blue-500 transition cursor-pointer"
+                >
+                  <div className="text-4xl mb-3">{roadmap.icon}</div>
+                  <h4 className="text-xl font-semibold text-gray-900 dark:text-white mb-2 group-hover:text-blue-600 dark:group-hover:text-blue-400 transition">{roadmap.title}</h4>
+                  <p className="text-gray-600 dark:text-gray-400 mb-4 text-sm">{roadmap.description}</p>
+                  <div className="flex items-center justify-between">
+                    <span className="text-xs font-medium text-gray-500 dark:text-gray-400 bg-white dark:bg-slate-600 px-2 py-1 rounded">
+                      {roadmap.difficulty}
+                    </span>
+                    <span className="text-blue-600 dark:text-blue-400 group-hover:translate-x-2 transition-transform">→</span>
+                  </div>
+                </motion.a>
+              ))}
+            </div>
+          </div>
+        ))}
+
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          className="mt-16 p-8 bg-gradient-to-r from-blue-50 to-indigo-50 dark:from-blue-900 dark:to-indigo-900 rounded-lg text-center border border-blue-200 dark:border-blue-800"
+        >
+          <h4 className="text-2xl font-bold text-gray-900 dark:text-white mb-2">Create Your Own Roadmap</h4>
+          <p className="text-gray-600 dark:text-gray-300 mb-6">Build a personalized trading journey based on your goals and experience</p>
+          <motion.a
+            href="/roadmaps"
+            whileHover={{ scale: 1.05 }}
+            whileTap={{ scale: 0.95 }}
+            className="inline-block px-6 py-2 bg-blue-600 text-white font-semibold rounded-lg hover:bg-blue-700 transition"
+          >
+            Get Started
+          </motion.a>
+        </motion.div>
       </div>
     </section>
   );
@@ -191,13 +239,14 @@ export function CTA() {
       <div className="container mx-auto px-4 text-center">
         <h2 className="text-4xl font-bold text-white mb-6">Ready to Begin Your Trading Journey?</h2>
         <p className="text-xl text-blue-100 mb-8">Join aspiring traders in the Philippines building wealth through structured learning.</p>
-        <motion.button
+        <motion.a
+          href="/signup"
           whileHover={{ scale: 1.05 }}
           whileTap={{ scale: 0.95 }}
-          className="px-8 py-4 bg-white text-blue-600 font-semibold rounded-lg shadow-lg hover:bg-gray-100 transition"
+          className="inline-block px-8 py-4 bg-white text-blue-600 font-semibold rounded-lg shadow-lg hover:bg-gray-100 transition"
         >
           Get Started for Free
-        </motion.button>
+        </motion.a>
       </div>
     </section>
   );
