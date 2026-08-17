@@ -1,121 +1,689 @@
-# TradeMap - AI-Powered Trading Education Platform
+<div align="center">
 
-A comprehensive web application that provides visual learning roadmaps for aspiring traders in the Philippines. Master stocks (PSE), forex, and crypto trading through structured, AI-powered learning paths.
+# 🗺️ TradeMap
 
-## 🚀 Features
+### AI-Powered Trading Education Platform
 
-### Core Features (MVP)
-- **Interactive Roadmap Viewer**: Visual node-based roadmaps for PSE, Forex, and Crypto trading
-- **User Authentication**: Google Sign-in and Email/Password authentication via Firebase
-- **AI-Powered Recommendations**: Personalized learning paths based on onboarding quiz
-- **Progress Tracking**: Track completed modules and maintain learning streaks
-- **Resource Library**: Curated learning resources (videos, articles, courses, tools)
-- **User Dashboard**: View progress, stats, and AI-recommended next steps
-- **Responsive Design**: Works seamlessly on desktop and mobile devices
+<img
+src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,40:0F172A,70:2563EB,100:14B8A6&height=220&section=header&text=TRADEMAP&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38"
+width="100%"
+/>
 
-## 🛠 Tech Stack
+<br/>
 
-### Frontend
-- **Framework**: Next.js 14 with App Router
-- **Language**: TypeScript
-- **Styling**: Tailwind CSS
-- **Roadmap Visualization**: ReactFlow
-- **Animations**: Framer Motion
-- **Icons**: Lucide React
+<p>
+  <strong>Learn the Market. Follow the Roadmap. Build Your Trading Knowledge.</strong>
+</p>
 
-### Backend & Database
-- **Authentication**: Firebase Auth (Google, Email/Password)
-- **Database**: Firestore
-- **Storage**: Firebase Storage
-- **Hosting**: Firebase Hosting
+<p>
+  A personalized learning platform helping aspiring traders in the Philippines
+  navigate <strong>PSE, Forex, and Crypto</strong> through interactive roadmaps,
+  curated resources, and AI-powered recommendations.
+</p>
 
-## 📋 Project Structure
+<br/>
 
+<img src="https://img.shields.io/badge/Next.js-14-black?style=for-the-badge&logo=next.js" />
+<img src="https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-3-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
+<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/ReactFlow-Roadmaps-FF007A?style=flat-square" />
+<img src="https://img.shields.io/badge/Framer_Motion-Animations-EF008F?style=flat-square&logo=framer" />
+<img src="https://img.shields.io/badge/Lucide-Icons-F8FAFC?style=flat-square&logo=lucide" />
+<img src="https://img.shields.io/badge/Status-In_Development-F59E0B?style=flat-square" />
+
+<br/><br/>
+
+**🇵🇭 PSE**   •   **💱 Forex**   •   **₿ Crypto**
+
+</div>
+
+---
+
+## ✨ The Idea
+
+Learning to trade can be overwhelming.
+
+Beginners often encounter thousands of disconnected videos, articles, indicators, strategies, and opinions without knowing **what to learn first or what to learn next**.
+
+**TradeMap solves this by turning trading education into a structured journey.**
+
+```text id="l9d4z3"
+                    🗺️ TRADEMAP
+                         │
+                         ▼
+                 ┌───────────────┐
+                 │  ONBOARDING   │
+                 │     QUIZ      │
+                 └───────┬───────┘
+                         │
+                         ▼
+                 ┌───────────────┐
+                 │ LEARNER       │
+                 │ PROFILE       │
+                 └───────┬───────┘
+                         │
+                         ▼
+              ┌──────────────────────┐
+              │  PERSONALIZED PATH   │
+              └──────────┬───────────┘
+                         │
+              ┌──────────┼──────────┐
+              ▼          ▼          ▼
+           🇵🇭 PSE     💱 Forex    ₿ Crypto
+              │          │          │
+              └──────────┼──────────┘
+                         ▼
+                 📚 LEARN & PRACTICE
+                         │
+                         ▼
+                  📊 TRACK PROGRESS
+                         │
+                         ▼
+                  🤖 AI RECOMMENDS
+                         │
+                         └──────────────► NEXT STEP
 ```
-src/
-├── app/              # Next.js app router pages
-├── components/       # React components
-├── context/         # Auth context
-├── lib/             # Utilities (Firebase, roadmap data)
-└── types/           # TypeScript types
-```
 
-## 🚦 Getting Started
+> **TradeMap transforms scattered trading information into a guided learning experience.**
 
-### Prerequisites
-- Node.js 18+ and npm
-- Firebase account
+---
 
-### Installation
+# 🚀 Core Features
 
-```bash
-# Install dependencies
-npm install
+<div align="center">
 
-# Set up environment variables
-cp .env.local.example .env.local
-# Edit .env.local with your Firebase credentials
+|            🗺️           |            🤖           |           📈          |
+| :----------------------: | :---------------------: | :-------------------: |
+| **Interactive Roadmaps** |  **AI Recommendations** | **Progress Tracking** |
+|   Visual learning paths  | Personalized next steps |   Modules & streaks   |
 
-# Run development server
-npm run dev
-```
+|              📚             |           👤           |         📱        |
+| :-------------------------: | :--------------------: | :---------------: |
+|     **Resource Library**    | **Learning Dashboard** | **Responsive UI** |
+| Curated educational content |    Stats & progress    |  Desktop & mobile |
 
-Open [http://localhost:3000](http://localhost:3000) to see the app.
+</div>
 
-## 📚 Current Implementation
+---
 
-✅ **Phase 1 Complete:**
-- Landing page with hero, features, roadmaps preview
-- Navigation component with auth state
-- Authentication context setup
-- TypeScript types and interfaces
-- Firebase configuration (client-side)
-- Onboarding quiz component (multi-step form)
-- Sample roadmap and resource data structure
+## 🗺️ Interactive Learning Roadmaps
 
-🔄 **Phase 2 In Progress:**
-- Build interactive roadmap viewer with ReactFlow
-- Implement progress tracking system
-- Create resource library
+TradeMap uses interactive node-based roadmaps to visualize the journey from beginner to advanced concepts.
 
-📋 **Planned:**
-- User dashboard
-- AI recommendation engine
-- Auth pages (Sign in/Sign up)
-- Admin panel for content management
-- Flutter mobile app
+### Supported Markets
 
-## 🎯 Development Priority
+**🇵🇭 Philippine Stocks**
 
-Follow the numbered tasks in Phase 2-4 to continue building:
+Learn the fundamentals of the Philippine Stock Exchange and stock-market concepts.
 
-1. Create authentication pages (signin, signup)
-2. Build roadmap viewer component with ReactFlow
-3. Implement progress tracking in Firestore
-4. Create user dashboard
-5. Add resource library with search/filter
-6. Implement AI recommendations
-7. Add remaining roadmaps (Forex, Crypto)
-8. Polish UI/UX and mobile responsiveness
+**💱 Forex**
 
-## 🌐 Deployment
+Build knowledge around currency markets, technical analysis, risk management, and trading concepts.
 
-```bash
-# Build for production
-npm run build
+**₿ Cryptocurrency**
 
-# Deploy to Firebase Hosting
-npm install -g firebase-tools
-firebase init
-firebase deploy
+Explore crypto-market fundamentals, trading concepts, risk, and digital-asset terminology.
+
+### Roadmap Experience
+
+```text id="z3up5e"
+BEGINNER
+   │
+   ├── Trading Fundamentals
+   │
+   ├── Market Structure
+   │
+   ├── Technical Analysis
+   │
+   ├── Risk Management
+   │
+   ├── Strategy Development
+   │
+   └── Advanced Concepts
+            │
+            ▼
+        NEXT LEVEL
 ```
 
 ---
 
-**Next Steps:** Continue with Phase 2 implementation. See TODO list for detailed tasks.
+# 🤖 AI-Powered Learning
 
-## Deploy on Vercel
+TradeMap uses AI-assisted recommendations to help learners determine **what to study next**.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```text id="x2fl4h"
+       QUIZ
+        │
+        ▼
+   LEARNER PROFILE
+        │
+        ▼
+     PROGRESS
+        │
+        ▼
+ ┌───────────────┐
+ │ AI ANALYSIS   │
+ │               │
+ │ • Knowledge   │
+ │ • Progress    │
+ │ • Interests   │
+ │ • Goals       │
+ └───────┬───────┘
+         │
+         ▼
+  PERSONALIZED
+  RECOMMENDATION
+         │
+         ▼
+    NEXT MODULE
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Example:
+
+> 🤖 **AI Recommendation**
+> "You've completed technical-analysis fundamentals. Your next recommended topic is **Risk Management**."
+
+The goal is not simply to provide content, but to help learners understand **what comes next in their journey**.
+
+---
+
+# 📊 Progress & Learning Streaks
+
+TradeMap keeps the learning journey measurable.
+
+```text id="4a4j0u"
+YOUR PROGRESS
+
+████████████████░░░░  80%
+
+16 / 20 Modules Completed
+
+🔥 7 Day Streak
+
+┌─────────────────────────────┐
+│ NEXT                        │
+│                             │
+│ Risk Management             │
+│ ███████████████░░░░  75%    │
+│                             │
+│ [ Continue Learning → ]     │
+└─────────────────────────────┘
+```
+
+Users can track:
+
+* Module completion
+* Overall roadmap progress
+* Learning streaks
+* Current learning path
+* Recommended modules
+* Learning statistics
+
+---
+
+# 📚 Resource Library
+
+Learning doesn't stop at the roadmap.
+
+TradeMap organizes useful educational resources into a central library.
+
+### Resource Types
+
+```text
+🎥 Videos
+📖 Articles
+🎓 Courses
+🛠️ Trading Tools
+📊 Educational Guides
+🔗 External Resources
+```
+
+Resources can be discovered through:
+
+* Categories
+* Search
+* Learning modules
+* Roadmap nodes
+* Personalized recommendations
+
+---
+
+# 👤 Personalized Dashboard
+
+The dashboard brings the entire learning journey together.
+
+```text id="i8nq4u"
+┌─────────────────────────────────────────────┐
+│                 TRADEMAP                    │
+├─────────────────────────────────────────────┤
+│                                             │
+│  👋 Welcome Back                            │
+│                                             │
+│  ┌────────────┐  ┌────────────┐             │
+│  │ Progress   │  │ 🔥 Streak  │             │
+│  │    80%     │  │   7 Days   │             │
+│  └────────────┘  └────────────┘             │
+│                                             │
+│  CONTINUE LEARNING                          │
+│  ┌───────────────────────────────────────┐  │
+│  │ Risk Management                       │  │
+│  │ ███████████████░░░░░  75%             │  │
+│  └───────────────────────────────────────┘  │
+│                                             │
+│  🤖 AI RECOMMENDATION                      │
+│  ┌───────────────────────────────────────┐  │
+│  │ Continue with Risk Management next.   │  │
+│  └───────────────────────────────────────┘  │
+│                                             │
+└─────────────────────────────────────────────┘
+```
+
+---
+
+# 🧠 Learning Loop
+
+TradeMap is built around a continuous learning cycle:
+
+```text id="5t6j8n"
+       DISCOVER
+          │
+          ▼
+        LEARN
+          │
+          ▼
+       PRACTICE
+          │
+          ▼
+         TEST
+          │
+          ▼
+        REVIEW
+          │
+          ▼
+       ADVANCE
+          │
+          └───────────────┐
+                          │
+                          ▼
+                       DISCOVER
+```
+
+This allows the platform to continuously guide learners toward their next step.
+
+---
+
+# 🏗️ Architecture
+
+```text id="t3qv4a"
+                         ┌────────────────────────┐
+                         │       TRADEMAP         │
+                         │                        │
+                         │   Next.js Application  │
+                         └───────────┬────────────┘
+                                     │
+                 ┌───────────────────┼───────────────────┐
+                 │                   │                   │
+                 ▼                   ▼                   ▼
+          ┌────────────┐      ┌────────────┐      ┌────────────┐
+          │ Roadmaps   │      │ Dashboard  │      │ Resources  │
+          │ ReactFlow  │      │ Progress   │      │ Library    │
+          └─────┬──────┘      └─────┬──────┘      └─────┬──────┘
+                │                   │                   │
+                └───────────────────┼───────────────────┘
+                                    │
+                                    ▼
+                           ┌─────────────────┐
+                           │ Firebase Layer  │
+                           ├─────────────────┤
+                           │ Authentication  │
+                           │ Firestore       │
+                           │ Storage         │
+                           └────────┬────────┘
+                                    │
+                                    ▼
+                           ┌─────────────────┐
+                           │ AI Recommendation│
+                           │     Engine       │
+                           └─────────────────┘
+```
+
+---
+
+# 🛠️ Tech Stack
+
+## Frontend
+
+| Technology        | Purpose                           |
+| ----------------- | --------------------------------- |
+| **Next.js 14**    | React framework & App Router      |
+| **TypeScript**    | Type-safe development             |
+| **Tailwind CSS**  | Styling & responsive UI           |
+| **ReactFlow**     | Interactive roadmap visualization |
+| **Framer Motion** | UI animations                     |
+| **Lucide React**  | Interface icons                   |
+
+## Backend & Infrastructure
+
+| Technology           | Purpose                       |
+| -------------------- | ----------------------------- |
+| **Firebase Auth**    | Google & Email authentication |
+| **Firestore**        | User profiles & progress      |
+| **Firebase Storage** | Resource/media storage        |
+| **Firebase Hosting** | Application deployment        |
+
+---
+
+# 📁 Project Structure
+
+```text id="w9g7i0"
+TradeMap/
+│
+├── src/
+│   ├── app/
+│   │   ├── page.tsx
+│   │   ├── dashboard/
+│   │   ├── roadmap/
+│   │   ├── resources/
+│   │   ├── onboarding/
+│   │   └── auth/
+│   │
+│   ├── components/
+│   │   ├── roadmap/
+│   │   ├── dashboard/
+│   │   ├── resources/
+│   │   ├── navigation/
+│   │   └── ui/
+│   │
+│   ├── context/
+│   │   └── AuthContext.tsx
+│   │
+│   ├── lib/
+│   │   ├── firebase.ts
+│   │   ├── roadmap-data.ts
+│   │   └── utils.ts
+│   │
+│   └── types/
+│       └── index.ts
+│
+├── public/
+│   ├── images/
+│   └── icons/
+│
+├── .env.local.example
+├── next.config.js
+├── tailwind.config.ts
+├── tsconfig.json
+└── package.json
+```
+
+---
+
+# 🚦 Getting Started
+
+## Prerequisites
+
+* Node.js **18+**
+* npm
+* Firebase project
+
+---
+
+## Installation
+
+```bash id="h7pj1k"
+git clone https://github.com/YOUR_USERNAME/trademap.git
+
+cd trademap
+
+npm install
+```
+
+---
+
+## Environment Variables
+
+Create your local environment file:
+
+```bash id="1bq6n5"
+cp .env.local.example .env.local
+```
+
+Configure your Firebase credentials:
+
+```env id="y5wq7a"
+NEXT_PUBLIC_FIREBASE_API_KEY=your_api_key
+NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN=your_auth_domain
+NEXT_PUBLIC_FIREBASE_PROJECT_ID=your_project_id
+NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET=your_storage_bucket
+NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID=your_sender_id
+NEXT_PUBLIC_FIREBASE_APP_ID=your_app_id
+```
+
+> 🔐 Keep production secrets and private credentials out of version control.
+
+---
+
+## Start Development
+
+```bash id="p8f1c6"
+npm run dev
+```
+
+Open:
+
+```text id="6h8a9q"
+http://localhost:3000
+```
+
+---
+
+# 📋 Development Status
+
+## 🟢 Phase 1 — Foundation
+
+* [x] Landing page
+* [x] Hero section
+* [x] Features section
+* [x] Roadmap preview
+* [x] Navigation
+* [x] Authentication context
+* [x] Firebase configuration
+* [x] TypeScript types
+* [x] Onboarding quiz
+* [x] Sample roadmap structure
+* [x] Resource structure
+
+## 🟡 Phase 2 — Learning Engine
+
+* [ ] Interactive ReactFlow roadmap
+* [ ] Module completion
+* [ ] Firestore progress tracking
+* [ ] Learning streaks
+* [ ] Resource library
+* [ ] Search & filtering
+
+## 🔵 Phase 3 — AI Personalization
+
+* [ ] User dashboard
+* [ ] AI recommendation engine
+* [ ] Personalized learning paths
+* [ ] Knowledge-gap detection
+* [ ] Learning analytics
+
+## 🟣 Phase 4 — Platform Expansion
+
+* [ ] Complete PSE roadmap
+* [ ] Forex roadmap
+* [ ] Crypto roadmap
+* [ ] Admin content management
+* [ ] Advanced resources
+* [ ] Flutter mobile application
+
+---
+
+# 🗺️ Development Roadmap
+
+```text id="x7v8ps"
+                         TRADEMAP
+                            │
+                            ▼
+                   ┌─────────────────┐
+                   │    FOUNDATION   │
+                   │       ✓         │
+                   └────────┬────────┘
+                            │
+                            ▼
+                   ┌─────────────────┐
+                   │ LEARNING ENGINE │
+                   │       ◐         │
+                   └────────┬────────┘
+                            │
+                            ▼
+                   ┌─────────────────┐
+                   │ AI PERSONALIZED │
+                   │       ○         │
+                   └────────┬────────┘
+                            │
+                            ▼
+                   ┌─────────────────┐
+                   │    EXPANSION    │
+                   │       ○         │
+                   └─────────────────┘
+```
+
+---
+
+# 🎨 Design Philosophy
+
+TradeMap combines **fintech aesthetics with modern educational UX**.
+
+### 🧭 Guided
+
+Users should always understand where they are and where they should go next.
+
+### 🧩 Structured
+
+Complex trading concepts are broken into manageable learning modules.
+
+### 🤖 Personalized
+
+AI recommendations adapt the learning experience to the individual learner.
+
+### 📊 Visual
+
+Progress and knowledge paths should be understandable at a glance.
+
+### ⚡ Interactive
+
+Roadmaps and learning modules should feel engaging rather than static.
+
+### 📱 Accessible
+
+The experience should work across desktop, tablet, and mobile screens.
+
+---
+
+# 📱 Responsive Experience
+
+TradeMap is designed for:
+
+```text
+┌───────────────────┐
+│     DESKTOP       │
+│                   │
+│     TRADEMAP      │
+│                   │
+└───────────────────┘
+
+         ↓
+
+┌───────────────┐
+│    TABLET     │
+│               │
+│    TRADEMAP   │
+│               │
+└───────────────┘
+
+         ↓
+
+┌─────────┐
+│ MOBILE  │
+│         │
+│TRADEMAP │
+│         │
+└─────────┘
+```
+
+---
+
+# 🔮 Future Vision
+
+TradeMap is designed to evolve into a broader trading education ecosystem.
+
+Potential future capabilities include:
+
+* 🤖 AI Trading Tutor
+* 📊 Interactive trading simulations
+* 📝 Knowledge assessments
+* 🏆 Achievements & badges
+* 🔥 Advanced streak system
+* 🎮 Gamified learning
+* 📱 Flutter mobile application
+* 🧪 Paper-trading practice
+* 🇵🇭 Philippine-market focused content
+* 🧠 AI-generated practice scenarios
+
+The long-term vision is to create a **complete, personalized learning ecosystem for aspiring traders**.
+
+---
+
+# ⚠️ Educational Disclaimer
+
+TradeMap is an **educational platform** and is not a financial advisory service.
+
+All content and AI-generated recommendations are intended for educational and informational purposes only.
+
+Trading stocks, forex, and cryptocurrency involves financial risk. Users should conduct their own research and consult appropriately qualified financial professionals before making investment decisions.
+
+---
+
+# 🤝 Contributing
+
+Contributions and suggestions are welcome.
+
+```bash id="n6e1ab"
+git checkout -b feature/your-feature
+
+git add .
+
+git commit -m "feat: add your feature"
+
+git push origin feature/your-feature
+```
+
+Then open a Pull Request.
+
+---
+
+<div align="center">
+
+<img
+src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,40:0F172A,70:2563EB,100:14B8A6&height=130&section=footer"
+width="100%"
+/>
+
+# 🗺️ TradeMap
+
+### Learn the Market. Follow the Roadmap. Build Your Knowledge.
+
+**🇵🇭 PSE · 💱 Forex · ₿ Crypto**
+
+<br/>
+
+<sub>AI-powered trading education for the next generation of traders.</sub>
+
+</div>
