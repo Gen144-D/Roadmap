@@ -1,3 +1,21 @@
+---
+
+# 📜 License & Usage
+
+Copyright (c) 2026 **Genesis G. Diaz**
+
+**All Rights Reserved.**
+
+This repository and its original source code, documentation, design, and project materials are the intellectual property of **Genesis G. Diaz**, unless otherwise stated.
+
+Permission is not granted to copy, modify, distribute, publish, sublicense, sell, or commercially use this project or substantial portions of its original source code without prior written permission from the copyright holder.
+
+The repository may be viewed for educational, evaluation, research, and portfolio purposes.
+
+Third-party dependencies, frameworks, libraries, services, images, icons, and other external materials are governed by their respective licenses and remain the property of their respective owners.
+
+For permission requests or other licensing inquiries, please contact the author through the GitHub profile associated with this repository.
+
 <div align="center">
 
 # 🗺️ TradeMap
@@ -40,6 +58,30 @@ width="100%"
 **🇵🇭 PSE**   •   **💱 Forex**   •   **₿ Crypto**
 
 </div>
+
+---
+
+---
+
+## 👨‍💻 Author & Ownership
+
+**TradeMap** is an original software project designed and developed by **Genesis G. Diaz**.
+
+| Role                   | Details                                                 |
+| ---------------------- | ------------------------------------------------------- |
+| **Author / Developer** | Genesis G. Diaz                                         |
+| **GitHub**             | [@Gen144-D](https://github.com/Gen144-D)                |
+| **Repository**         | [Gen144-D/Roadmap](https://github.com/Gen144-D/Roadmap) |
+| **Project**            | TradeMap — AI-Powered Trading Education Platform        |
+| **Year**               | 2026                                                    |
+
+### Copyright
+
+© 2026 **Genesis G. Diaz**. All rights reserved.
+
+This repository contains original project code, documentation, design, and implementation created for TradeMap. Unauthorized reproduction, redistribution, or commercial use of the project's original materials is not permitted without prior written permission from the author.
+
+> **Note:** Third-party libraries, frameworks, services, assets, and other materials remain subject to their respective licenses and copyrights.
 
 ---
 
@@ -435,7 +477,7 @@ TradeMap/
 ## Installation
 
 ```bash id="h7pj1k"
-git clone https://github.com/YOUR_USERNAME/trademap.git
+git clone https://github.com/Gen144-D/Roadmap.git
 
 cd trademap
 
